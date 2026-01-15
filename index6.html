@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Investeren</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Investeren</h2>
+
+<p>Beschikbaar saldo: €<span id="saldo">1000</span></p>
+
+<form>
+    <label>Belegging</label>
+    <select id="asset">
+        <option value="Aandeel A">Aandeel A</option>
+        <option value="Crypto X">Crypto X</option>
+    </select>
+
+    <label>Prijs (€)</label>
+    <input type="number" id="price" value="100" readonly>
+
+    <label>Bedrag (€)</label>
+    <input type="number" id="amount" required>
+
+    <button type="submit">Investeren</button>
+</form>
+
+<p id="message"></p>
+
+<script src="script5.js"></script>
+</body>
+</html>
