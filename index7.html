@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beleggingen</title>
+    <link rel="stylesheet" href="beleg.css">
+</head>
+<body>
+ 
+    <div class="container">
+        <h1>Beleggingen</h1>
+ 
+        <div class="balance-box">
+            <p>Huidig saldo: € <span id="balance">670</span></p>
+        </div>
+ 
+        <div class="market-section">
+            <h2>Marktprijzen</h2>
+            <div id="market-list"></div>
+        </div>
+ 
+        <div class="invest-section">
+            <h2>Koop / Verkoop</h2>
+ 
+            <label for="Catagorie">Kies categorie:</label>
+            <select  id="Catagorie"></select>
+            <label for="asset">Kies asset:</label>
+            <select id="asset"></select>
+ 
+            <label for="amount">Aantal:</label>
+            <input type="number" id="amount" min="1" placeholder="Aantal">
+ 
+            <button id="buyBtn">Kopen</button>
+            <button id="sellBtn" class="sell">Verkopen</button>
+ 
+            <p id="message"></p>
+        </div>
+ 
+        <div class="portfolio-section">
+            <h2>Jouw Portfolio</h2>
+            <div id="portfolio"></div>
+        </div>
+    </div>
+ 
+    <script src="script6.js"></script>
+</body>
+</html>
+ 
+ 
